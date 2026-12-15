@@ -1,0 +1,11 @@
+十字路口|路口|intersection|crossroads;北边的十字路口;Northern crossroads
+赛道入口|赛车场入口|赛道|赛车场|race track|racetrack;赛车场入口路边两根，赛道里面左下弯道内侧还有一根;Two on the entrance road and one inside the southwest bend
+护林站|护林员站|营地|ranger station|campground;护林站去十字路口的路上，营地指示牌附近;Near the campground sign heading from the ranger station toward the crossroads
+高尔夫|golf;高尔夫球场入口路边;Golf course entrance road
+滑雪|雪山|ski;雪山下层的入口道路旁;Lower ski mountain entrance road
+越野赛道|泥地赛道|越野赛车场|越野|泥地|泥土|dirt racetrack|dirt;越野赛道停车场;Dirt racetrack parking lot
+购物街|商业街|商场|strip mall;购物街路边，两根挨在一起;Two together beside the strip mall road
+镇上|城镇|小镇|镇里|town|零食|stop and snack;镇上便利店附近一根，去港口的路边还有一根;One near Stop and Snack and another on the road toward the port
+港口|port road;镇上通往港口的路边;Town road toward the port
+码头|marina;游艇码头旁的路边;Road beside the marina
+海岛|岛上|小岛|渡轮|island|ferry|taco;岛上渡轮旁一根，墨西哥卷饼车左边路旁还有一根;One near the island ferry and one west of the taco truck

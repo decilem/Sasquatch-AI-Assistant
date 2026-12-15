@@ -1,0 +1,28 @@
+# Local Python dependencies & caches
+.wiki-py/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large intermediate / raw dumps (reproducible from Fandom wiki export)
+sas-wiki.xml.gz
+wiki-pages.json
+
+# Server deployment snapshots & local duplicates
+debian/
+
+# Secrets, credentials, and logs
+secrets/
+.env
+.env.*
+*.key
+*.kdbx
+*.log
+session
+node_modules/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/

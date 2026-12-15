@@ -1,0 +1,4794 @@
+{
+ "Map:Sasquatch House": {
+  "id": "46533",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    6360,
+    2900
+   ]
+  ],
+  "description": "[[Sasquatch House]] area map. Outdated: no [[River]] connection.",
+  "markers": [
+   {
+    "title": "Dig spot 1",
+    "position": [
+     3439,
+     352
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 2",
+    "position": [
+     2651.2968760589597,
+     2462.852918872745
+    ],
+    "description": ""
+   },
+   {
+    "title": "Raccoon Shop entrance",
+    "position": [
+     4298.855676223616,
+     1092.1264235426227
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 3 - The Greatish Outdoors",
+    "position": [
+     3860.8030252785493,
+     442.64884502277874
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 4 - Bad News Bears",
+    "position": [
+     4859.25,
+     796.75
+    ],
+    "description": "Appears only immediately after being caught by a ranger at the campsites."
+   },
+   {
+    "title": "Tape 29 - In The Doghouse",
+    "position": [
+     2233.7503217683034,
+     948.2301935711602
+    ],
+    "description": "Inside the dog house. Appears after you buy it."
+   },
+   {
+    "title": "Bear",
+    "position": [
+     3742.625,
+     629.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Construction Duck",
+    "position": [
+     4002.0917989943864,
+     1986.572307569781
+    ],
+    "description": ""
+   },
+   {
+    "title": "Duck with a hat",
+    "position": [
+     2733.5,
+     703.5
+    ],
+    "description": "Appears here after receiving the hat at the [[RV Park]]."
+   },
+   {
+    "title": "Hungry Duck",
+    "position": [
+     2874,
+     514
+    ],
+    "description": "Appears here after being rescued at the [[Lake]]."
+   },
+   {
+    "title": "Halloween Jack",
+    "position": [
+     4119,
+     975.5
+    ],
+    "description": "Appears here during [[Halloween]]."
+   },
+   {
+    "title": "Winter Jack",
+    "position": [
+     4224,
+     974.5
+    ],
+    "description": "Appears here during [[Winter Holidays]]."
+   },
+   {
+    "title": "Rabbit",
+    "position": [
+     4390,
+     921
+    ],
+    "description": "Hosts the [[Running Races]]."
+   },
+   {
+    "title": "Valet Duck",
+    "position": [
+     2755.5,
+     1026.5
+    ],
+    "description": "Appears here after being hired near the [[Car Dealership]]."
+   },
+   {
+    "title": "Virtual Duck",
+    "position": [
+     2589,
+     844
+    ],
+    "description": "Visible only with [[VR Goggles]]."
+   },
+   {
+    "title": "To Intersection",
+    "position": [
+     3132.01171875,
+     2899.9921875
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Campsite A",
+    "position": [
+     5173.900317941968,
+     772.1606050557099
+    ],
+    "description": ""
+   },
+   {
+    "title": "To River",
+    "position": [
+     3857.77734375,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "Talking Fish",
+    "position": [
+     2401.25,
+     760.25
+    ],
+    "description": "Awards a [[Treasure Map]] piece after being released at the [[Golf Course]]."
+   },
+   {
+    "title": "Dog House",
+    "position": [
+     2233.043214987117,
+     1005.5058428472705
+    ],
+    "description": "Appear after you buy it in the [[Pet Shop]]. It can be customized by the [[Construction Duck]]."
+   },
+   {
+    "title": "Doctor Duck",
+    "position": [
+     2769,
+     818
+    ],
+    "description": "Appears if you have zero [[health]]."
+   },
+   {
+    "title": "Newspaper stand",
+    "position": [
+     3473.3085091883213,
+     1001.2632021601512
+    ],
+    "description": "Installed by [[Construction Duck]]s."
+   },
+   {
+    "title": "Vending machine",
+    "position": [
+     4030.508652763321,
+     1039.4469683442248
+    ],
+    "description": "Installed by [[Construction Duck]]s."
+   }
+  ]
+ },
+ "Map:Campsite A": {
+  "id": "46544",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    2270,
+    1840
+   ]
+  ],
+  "description": "[[Campground]] Campsite A satellite map",
+  "markers": [
+   {
+    "title": "Dig spot 3",
+    "position": [
+     1733.472274078821,
+     1367.8980682053761
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Sasquatch House",
+    "position": [
+     0.0078125,
+     1024.609375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Campsite B",
+    "position": [
+     2270,
+     897.15625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit Race 1 finish",
+    "position": [
+     1146,
+     409
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Campsite B": {
+  "id": "46552",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    2270,
+    2260
+   ]
+  ],
+  "description": "[[Campground]] campsite B map",
+  "markers": [
+   {
+    "title": "Secret cache 1",
+    "position": [
+     232.37296596742917,
+     1756.0996910767906
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Campsite A",
+    "position": [
+     0,
+     1121.984375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Campsites C-D",
+    "position": [
+     2269.989544304114,
+     876.1053018901323
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Campsites C-D": {
+  "id": "46565",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3100,
+    2460
+   ]
+  ],
+  "description": "[[Campground]] campsites C and D map",
+  "markers": [
+   {
+    "title": "Dig spot 6",
+    "position": [
+     1799.9403115103567,
+     438.4062043356594
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 2",
+    "position": [
+     2188.4375,
+     382.5
+    ],
+    "description": "Can be reached from the [[Lake]] area."
+   },
+   {
+    "title": "Waterfall Cave entrance",
+    "position": [
+     2524,
+     2252.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 6 - Rainy Day",
+    "position": [
+     1611.5,
+     1365
+    ],
+    "description": "Appears only on rainy days."
+   },
+   {
+    "title": "To Campsite B",
+    "position": [
+     0.015625,
+     924.328125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ranger Station",
+    "position": [
+     3100,
+     1646.0625
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Sturgeon Lake",
+    "position": [
+     1138.7954711009347,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Lake",
+    "position": [
+     3099.9921875,
+     483.984375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Fox Mischief",
+    "position": [
+     2634.4453125,
+     1913.125
+    ],
+    "description": "Scare 4 campers."
+   }
+  ]
+ },
+ "Map:Driving Range": {
+  "id": "46579",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    8520,
+    2760
+   ]
+  ],
+  "description": "[[Golf Course]] driving range map",
+  "markers": [
+   {
+    "title": "Dig spot 24",
+    "position": [
+     3768.879143724298,
+     1837.0634175226503
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 25",
+    "position": [
+     1248,
+     283
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 26",
+    "position": [
+     7806.458864299485,
+     838.6286424872454
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Secret cache 10",
+    "position": [
+     7669.280148749295,
+     1278.449060385278
+    ],
+    "description": "Underwater. To unlock, hit a golf ball into the lake, then dive and hit it into the underwater hole."
+   },
+   {
+    "title": "Golfer who buys Smores",
+    "position": [
+     8275.95566992044,
+     1537.3385306472026
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Golf Course Entrance",
+    "position": [
+     6664.125,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Golf Course main area",
+    "position": [
+     8519.99609375,
+     2076.70703125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Golf Course Podium",
+    "position": [
+     6643.453125,
+     2760
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 3 finish",
+    "position": [
+     587,
+     992
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Golf Course Entrance": {
+  "id": "46598",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    5000,
+    2760
+   ]
+  ],
+  "description": "[[Golf Course]] entrance map",
+  "markers": [
+   {
+    "title": "Dig spot 23",
+    "position": [
+     708,
+     2230
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 9",
+    "position": [
+     4232.75,
+     634.75
+    ],
+    "description": "To unlock, hit a golf ball into the hole nearby."
+   },
+   {
+    "title": "Tape 21 - Widgets and Doodads",
+    "position": [
+     1706.9557697843259,
+     1989.798482258945
+    ],
+    "description": ""
+   },
+   {
+    "title": "Golf Pro",
+    "position": [
+     3077.75,
+     1936.5
+    ],
+    "description": "Awards a [[Treasure Map]] piece."
+   },
+   {
+    "title": "Pro Shop Guy",
+    "position": [
+     1707.662876565512,
+     1921.2091244838496
+    ],
+    "description": "Starts [[Golfing]] events."
+   },
+   {
+    "title": "Pro Shop",
+    "position": [
+     2057.85750994815,
+     1847.4932425451518
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     740.3407999023152,
+     1528.0577541441291
+    ],
+    "description": ""
+   },
+   {
+    "title": "Golf Cart for sale",
+    "position": [
+     2644.875,
+     1763.125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     2654.4788565742992,
+     878.9337290148785
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     4306.280297426074,
+     1403.6069606552967
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Intersection",
+    "position": [
+     0,
+     1187.2322856122132
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Driving Range",
+    "position": [
+     2628,
+     2760
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Golf Course main area",
+    "position": [
+     4999.9921875,
+     2301.53125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     1592,
+     1056
+    ],
+    "description": "Always stays in this position. "
+   }
+  ]
+ },
+ "Map:Golf Course Lake": {
+  "id": "46617",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3620,
+    1540
+   ]
+  ],
+  "description": "[[Golf Course]] lake map. Outdated: no [[Fast River]] connection, [[Golf Course Cave]], or [[Dig Spot]] 28.",
+  "markers": [
+   {
+    "title": "Dig spot 28",
+    "position": [
+     2782,
+     1091
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 29",
+    "position": [
+     1991.212695821318,
+     458.20519420888286
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Golf Course Cave entrance",
+    "position": [
+     1679,
+     1354
+    ],
+    "description": "Can be entered by a boat. This lake must be reached through the [[River]], the [[Lake]], and the [[Fast River]]. The path must be first unblocked by giving a [[Dynamite]] received from the [[Mushroom Hunter]] to a [[Demolition Duck]]."
+   },
+   {
+    "title": "Secret cache 12",
+    "position": [
+     766.6805275015141,
+     1057.1246378738886
+    ],
+    "description": "To unlock, hit a golf ball into the hole across the lake to the right."
+   },
+   {
+    "title": "To Golf Course main area",
+    "position": [
+     0,
+     817
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Fast River",
+    "position": [
+     1722.6484375,
+     0.0078125
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Golf Course": {
+  "id": "46633",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    5060,
+    4480
+   ]
+  ],
+  "description": "[[Golf Course]] main area map",
+  "markers": [
+   {
+    "title": "Dig spot 27",
+    "position": [
+     2395.677774660023,
+     1702.359575706613
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 23 - Windy Pines",
+    "position": [
+     2747,
+     2594
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Golf Course Entrance",
+    "position": [
+     0,
+     1011.67578125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Driving Range",
+    "position": [
+     0,
+     3835.171875
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Golf Course Eastern Lake",
+    "position": [
+     5059.99609375,
+     2013.0234375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Talking Fish release point",
+    "position": [
+     1490.546875,
+     2194.1875
+    ],
+    "description": "Awards a [[Treasure Map]] piece."
+   },
+   {
+    "title": "Fox Mischief",
+    "position": [
+     561.5,
+     698.21875
+    ],
+    "description": "Hit 3 golf balls."
+   },
+   {
+    "title": "Animal Night Race",
+    "position": [
+     706.0571695582237,
+     345.1012548494033
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 3 start",
+    "position": [
+     4568.616913246283,
+     260.92240225783604
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Golf Course Podium": {
+  "id": "46641",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3620,
+    1540
+   ]
+  ],
+  "description": "[[Golf Course]] podium area map",
+  "markers": [
+   {
+    "title": "Secret cache 11",
+    "position": [
+     1681.25,
+     1031.875
+    ],
+    "description": "To unlock, hit a golf ball into the hole to the left."
+   },
+   {
+    "title": "To Driving Range",
+    "position": [
+     2386.1484375,
+     0
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:East Highway": {
+  "id": "46668",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3945,
+    1190
+   ]
+  ],
+  "description": "East [[Highway]] map.",
+  "markers": [
+   {
+    "title": "Dig Spot 40",
+    "position": [
+     1945.5,
+     275.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig Spot 39",
+    "position": [
+     1437.017756066361,
+     886.5351269126339
+    ],
+    "description": ""
+   },
+   {
+    "title": "Goldfish Pond entrance",
+    "position": [
+     2073.755482879609,
+     903.53022946491
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 16",
+    "position": [
+     531.0362123492191,
+     1118
+    ],
+    "description": "In the forest behind the [[Billboard]]. To unlock, call the number from the \"Need money?\" billboard ad."
+   },
+   {
+    "title": "To Sawmill",
+    "position": [
+     1608.1853462405502,
+     735.9921875
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ski Mountain Lower Level",
+    "position": [
+     3909.0062675219797,
+     1010.9921875
+    ],
+    "description": "On the left of the fork. "
+   },
+   {
+    "title": "Rabbit race 8 start",
+    "position": [
+     1626.8540988504544,
+     835.5490292971081
+    ],
+    "description": ""
+   },
+   {
+    "title": "Billboard #8162",
+    "position": [
+     823.0722933011413,
+     975.8906191581208
+    ],
+    "description": "Can be rented."
+   },
+   {
+    "title": "Billboard",
+    "position": [
+     2108.349084419834,
+     518.6559876977151
+    ],
+    "description": "Can't be rented."
+   },
+   {
+    "title": "To Farm valley",
+    "position": [
+     3884.0999142045025,
+     304
+    ],
+    "description": "If you choose to go straight, you'll enter Farm Valley. "
+   },
+   {
+    "title": "Sasquatch sign",
+    "position": [
+     1704.44671708741,
+     576
+    ],
+    "description": "just a little Easter egg"
+   },
+   {
+    "title": "To intersection",
+    "position": [
+     40.712042184574045,
+     44
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:West Highway": {
+  "id": "46680",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    8210,
+    1790
+   ]
+  ],
+  "description": "West [[Highway]] map. Outdated: no [[Dirt  Racetrack]] Road connection, no [[Billboard]]s.",
+  "markers": [
+   {
+    "title": "Dig spot 57",
+    "position": [
+     5272.188160526898,
+     1482.80292014819
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 58",
+    "position": [
+     1738.4220215471269,
+     227.59999519441996
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 59",
+    "position": [
+     4983,
+     423
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Secret cache 20",
+    "position": [
+     5132.375,
+     363.75
+    ],
+    "description": "To reach, enter the forest via the narrow trail to the west, and use the canoe."
+   },
+   {
+    "title": "To Intersection",
+    "position": [
+     8210,
+     486.25390625
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Dirt Racetrack Road",
+    "position": [
+     5621.9609375,
+     1790
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Museum",
+    "position": [
+     1125.4375,
+     1790
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Strip Mall",
+    "position": [
+     0,
+     436.01953125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Billboard #2891",
+    "position": [
+     3213.0932137116715,
+     1295.419623133755
+    ],
+    "description": "Can be rented."
+   },
+   {
+    "title": "Billboard",
+    "position": [
+     6588,
+     1034
+    ],
+    "description": "Can't be rented."
+   }
+  ]
+ },
+ "Map:Intersection": {
+  "id": "46702",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    1930,
+    3420
+   ]
+  ],
+  "description": "[[Intersection]] map.",
+  "markers": [
+   {
+    "title": "Dig spot 21",
+    "position": [
+     1149.402072818733,
+     3104.90587619013
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 22",
+    "position": [
+     1270.4941090969292,
+     380.6002249736592
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 8",
+    "position": [
+     1183.564169184808,
+     1843.8693202915708
+    ],
+    "description": "The beginning of the trail leading to the cache is near the [[Bus]]."
+   },
+   {
+    "title": "Tape 11 - Where Ya Headed?",
+    "position": [
+     979,
+     2448
+    ],
+    "description": ""
+   },
+   {
+    "title": "Bus Stop",
+    "position": [
+     1518.1582592075174,
+     2411.2341238461267
+    ],
+    "description": ""
+   },
+   {
+    "title": "Bicycle for sale",
+    "position": [
+     970.1505037879432,
+     429.21381618023435
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Sasquatch House",
+    "position": [
+     298.5758383560197,
+     1949.6701724266081
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ranger Station",
+    "position": [
+     0.0078125,
+     530.03125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Lake",
+    "position": [
+     1022.734375,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Golf Course Entrance",
+    "position": [
+     1930,
+     544.546875
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Race Track Entrance",
+    "position": [
+     969.25,
+     3420
+    ],
+    "description": ""
+   },
+   {
+    "title": "To East Highway",
+    "position": [
+     1929.9921875,
+     2451.796875
+    ],
+    "description": ""
+   },
+   {
+    "title": "To West Highway",
+    "position": [
+     0,
+     2451.6484375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     748,
+     2264
+    ],
+    "description": "The location can change randomly. "
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     1116,
+     3080
+    ],
+    "description": "Can change spots randomly. "
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     1124,
+     748
+    ],
+    "description": "Changes spots every day."
+   }
+  ]
+ },
+ "Map:Island": {
+  "id": "46733",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    4210,
+    2225
+   ]
+  ],
+  "description": "[[Island]] map. Outdated: no [[Island Cave]], no Pirate Ship, no [[Scuba Diving Shop]], no [[Sailor]], no [[Water Skier]].",
+  "markers": [
+   {
+    "title": "Dig spot 92",
+    "position": [
+     2997.125,
+     466.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 93",
+    "position": [
+     3310.9391145583604,
+     1427.2950378250462
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 94",
+    "position": [
+     3060.3581489753774,
+     1616.7112668353925
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 95",
+    "position": [
+     2067.8453932324096,
+     1756.2764677720872
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 96",
+    "position": [
+     1436.399037632823,
+     1520.1248999426925
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 97",
+    "position": [
+     1811.6075733999346,
+     1378.2395048802293
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 98",
+    "position": [
+     2123.7952172937953,
+     951.9425041723896
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 99",
+    "position": [
+     1251.313837657244,
+     1025.4816094157904
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 100",
+    "position": [
+     1307.617215109223,
+     821.5696913911198
+    ],
+    "description": "Behind the building."
+   },
+   {
+    "title": "Dig spot 101",
+    "position": [
+     296.2777413171634,
+     422.14274836836887
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 102",
+    "position": [
+     736,
+     1836
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 103",
+    "position": [
+     2262,
+     352
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 104",
+    "position": [
+     3620,
+     470
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 105",
+    "position": [
+     3426,
+     960
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 106",
+    "position": [
+     3650,
+     1932
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Isalnd Cave entrance",
+    "position": [
+     1985.5558415718253,
+     1064.1957056857539
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 35",
+    "position": [
+     825.84375,
+     1452.875
+    ],
+    "description": "The key for the cache is in the safe (to the north). Use 8x zoom with your [[Camera]] on the sign (to the south) to read the code for the safe. "
+   },
+   {
+    "title": "Secret cache 36",
+    "position": [
+     2960.71875,
+     614.1875
+    ],
+    "description": "To unlock, catch the fish in the pond nearby. It has the key in its mouth."
+   },
+   {
+    "title": "Tape 25 - Sunscreen",
+    "position": [
+     1465.4788040091196,
+     1590.8134809744352
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 27 - Surfin’, Bro",
+    "position": [
+     1271.7315459640056,
+     784.3581970311778
+    ],
+    "description": "In the bedroom."
+   },
+   {
+    "title": "Tape 31 - Submerged Sasquatch",
+    "position": [
+     2145.361974119985,
+     444.0630585851518
+    ],
+    "description": "Underwater, inside the pirate ship."
+   },
+   {
+    "title": "Boating Instructor",
+    "position": [
+     2577.5,
+     1432
+    ],
+    "description": ""
+   },
+   {
+    "title": "Demolition Duck",
+    "position": [
+     2176,
+     918
+    ],
+    "description": ""
+   },
+   {
+    "title": "Ferry Captain",
+    "position": [
+     2694.5,
+     1429.5
+    ],
+    "description": "Talk to him to start the [[Substitute Ferry Captain]] job."
+   },
+   {
+    "title": "Harbormaster",
+    "position": [
+     2777.5,
+     1431
+    ],
+    "description": "Starts [[Boat Racing]] events."
+   },
+   {
+    "title": "Island Boat Club",
+    "position": [
+     2677.990157048752,
+     1449.5689014324223
+    ],
+    "description": ""
+   },
+   {
+    "title": "Island Ranger",
+    "position": [
+     2432.1379680649543,
+     1529.2068026635573
+    ],
+    "description": "Drives in circles around the Island."
+   },
+   {
+    "title": "Island Shop",
+    "position": [
+     2173.99979875804,
+     1668.0648968190656
+    ],
+    "description": ""
+   },
+   {
+    "title": "Ex Mayor",
+    "position": [
+     3022.1743827913037,
+     1296.8338366961282
+    ],
+    "description": "After [[Mayor Election]]."
+   },
+   {
+    "title": "Rich Uncle Duck",
+    "position": [
+     2681,
+     609.75
+    ],
+    "description": "Runs around the small island."
+   },
+   {
+    "title": "RV Dude",
+    "position": [
+     1331.40625,
+     1203.640625
+    ],
+    "description": "Offers a sleeping spot for coins."
+   },
+   {
+    "title": "Sailor",
+    "position": [
+     2744.75,
+     1307.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Scuba Diving Shop",
+    "position": [
+     2343.5,
+     1402
+    ],
+    "description": ""
+   },
+   {
+    "title": "Scuba Specialist",
+    "position": [
+     2322.5,
+     1358.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Surfboard Shaper",
+    "position": [
+     1451.5,
+     753.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Surf Event Coordinator",
+    "position": [
+     1358.9487480059838,
+     713.4928393041384
+    ],
+    "description": "Starts [[Surfing]] competitions."
+   },
+   {
+    "title": "Surf Shack",
+    "position": [
+     1316.515625,
+     761.4140625
+    ],
+    "description": "Win all [[Surfing]] events to make it your house."
+   },
+   {
+    "title": "Surf Shop Manager",
+    "position": [
+     2116.5,
+     1684.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Taco Chef",
+    "position": [
+     1993.245627817229,
+     1676.1966248027109
+    ],
+    "description": ""
+   },
+   {
+    "title": "Taco Truck",
+    "position": [
+     2005.1117634890159,
+     1717.2309151984425
+    ],
+    "description": ""
+   },
+   {
+    "title": "Visitor Center",
+    "position": [
+     2447.25,
+     1706.0625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Water Skier",
+    "position": [
+     2816.25,
+     1012.375
+    ],
+    "description": "Starts [[Water Skiing]] activity."
+   },
+   {
+    "title": "Ferry dock",
+    "position": [
+     3207.082806071586,
+     1322.1129041235472
+    ],
+    "description": ""
+   },
+   {
+    "title": "4x4 for sale",
+    "position": [
+     2477.875,
+     713
+    ],
+    "description": ""
+   },
+   {
+    "title": "Motorcycle for sale",
+    "position": [
+     1254.625,
+     1213.9375
+    ],
+    "description": ""
+   },
+   {
+    "title": "RV Home",
+    "position": [
+     1305.3191180703666,
+     1216.9307704220482
+    ],
+    "description": "Costs 20 coins to sleep at."
+   },
+   {
+    "title": "ATM",
+    "position": [
+     2110.625,
+     1639.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Beach Ball",
+    "position": [
+     1691.9296875,
+     1776.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Newspaper stand",
+    "position": [
+     2234.7667877662593,
+     1638.8967420951203
+    ],
+    "description": ""
+   },
+   {
+    "title": "Telephone",
+    "position": [
+     2354.5,
+     1638.875
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Lake": {
+  "id": "46755",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    6080,
+    3660
+   ]
+  ],
+  "description": "[[Lake]] map. Outdated: no [[River]] connection, no [[Fast River]] connection.",
+  "markers": [
+   {
+    "title": "Dig spot 13",
+    "position": [
+     4137.28177672249,
+     3146.271622889543
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 14",
+    "position": [
+     196,
+     883
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 15",
+    "position": [
+     2445.1752493430818,
+     1422.6988437473337
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 16",
+    "position": [
+     4133.746242816557,
+     883.8834764831845
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 17",
+    "position": [
+     4024.8517985138287,
+     2368.8077169749345
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Tape 5 - Piddle Paddle Let’s Get Addle",
+    "position": [
+     1640,
+     526
+    ],
+    "description": ""
+   },
+   {
+    "title": "Bear who likes fish and honey",
+    "position": [
+     4187.0444164484925,
+     3440.9583739490367
+    ],
+    "description": ""
+   },
+   {
+    "title": "Fisher",
+    "position": [
+     4771.078125,
+     1790.3359375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Hungry Duck",
+    "position": [
+     855.3828125,
+     1751.31640625
+    ],
+    "description": "Before being rescued. Later it's found near the [[Sasquatch House]]."
+   },
+   {
+    "title": "Saltwater Fisher",
+    "position": [
+     4999.25,
+     1597.5
+    ],
+    "description": "After all saltwater fish is collected, he moves here from the [[Marina]]."
+   },
+   {
+    "title": "To Ranger Station",
+    "position": [
+     3170.5,
+     3659.9921875
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Campsites C-D",
+    "position": [
+     0,
+     3361.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Intersection",
+    "position": [
+     5596.74609375,
+     3659.99609375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Maze",
+    "position": [
+     2522.09765625,
+     0.00390625
+    ],
+    "description": ""
+   },
+   {
+    "title": "To River",
+    "position": [
+     0.00390625,
+     392.73046875
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Fast River",
+    "position": [
+     4619.5625,
+     0.0078125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Treasure Map piece",
+    "position": [
+     2447.672220164146,
+     3007.6344996031557
+    ],
+    "description": "Ask Bear (to the east) for help."
+   },
+   {
+    "title": "Fox Mischief",
+    "position": [
+     2880.399473163401,
+     2744.634971175584
+    ],
+    "description": "Push 3 canoes away from shore."
+   },
+   {
+    "title": "Rabbit race 9 start",
+    "position": [
+     1568.3628406717623,
+     3152.9891373108153
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 9 finish",
+    "position": [
+     5416.5,
+     1616
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Marina": {
+  "id": "46767",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    4030,
+    2570
+   ]
+  ],
+  "description": "[[Marina]] map. Outdated: no [[River Mouth]] connection.",
+  "markers": [
+   {
+    "title": "Dig spot 79",
+    "position": [
+     1691.75,
+     1796.875
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 80",
+    "position": [
+     3506.625,
+     2088.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 81",
+    "position": [
+     3576.457710893909,
+     1625.3733249049276
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 82",
+    "position": [
+     766.75,
+     1628.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 83",
+    "position": [
+     3380,
+     360
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 84",
+    "position": [
+     1936,
+     348
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 85",
+    "position": [
+     236,
+     944
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Secret cache 32",
+    "position": [
+     3430.174995535942,
+     2276.7512528992106
+    ],
+    "description": "To unlock, bring a [[Beach Ball]] from the [[Island]] using the [[Ferry]]."
+   },
+   {
+    "title": "Secret cache 33",
+    "position": [
+     1264,
+     488
+    ],
+    "description": "Underwater, inside the shipwreck."
+   },
+   {
+    "title": "Boat Dealership",
+    "position": [
+     2270.1171875,
+     2121.765625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Boat Salesperson",
+    "position": [
+     2317,
+     2238.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Goon Jr",
+    "position": [
+     3166.5,
+     1529.5
+    ],
+    "description": "After [[Storyline]] chapter 3, only if you let him go free."
+   },
+   {
+    "title": "Marina Cabin",
+    "position": [
+     2483.535792222451,
+     1187.8510040457516
+    ],
+    "description": "Given to Sasquatch by [[Saltwater Fisher]] when he moves out."
+   },
+   {
+    "title": "Marine Mechanic",
+    "position": [
+     2735.625,
+     1218.125
+    ],
+    "description": "Upgrades and repaints boats."
+   },
+   {
+    "title": "Saltwater Fisher",
+    "position": [
+     2448.53125,
+     1105.3125
+    ],
+    "description": "Moves to the [[Lake]] area after all fish is collected."
+   },
+   {
+    "title": "Ferry dock",
+    "position": [
+     856.875,
+     1461.125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Town",
+    "position": [
+     2558.3046875,
+     2570
+    ],
+    "description": ""
+   },
+   {
+    "title": "To River Mouth",
+    "position": [
+     4029.9921875,
+     925.2578125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To River Mouth",
+    "position": [
+     4030,
+     1587
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ocean",
+    "position": [
+     8.485281374238571,
+     796.2022356160526
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Maze": {
+  "id": "46782",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    4000,
+    4400
+   ]
+  ],
+  "description": "[[Maze]] map",
+  "markers": [
+   {
+    "title": "Dig spot 18",
+    "position": [
+     3261.8835816135434,
+     3765.343609818365
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 19",
+    "position": [
+     1801.25,
+     2830.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 20",
+    "position": [
+     481.75,
+     925.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 7",
+    "position": [
+     3102.625,
+     971.75
+    ],
+    "description": "Can be reached through the hidden gap in the top right corner of the Maze."
+   },
+   {
+    "title": "Hidden gap",
+    "position": [
+     3224.7604756012497,
+     2924.9472003781534
+    ],
+    "description": "A gap in the hedge. Allows to reach the Secret Cache in the bottom right corner."
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     2363.8579695066283,
+     3715.846135135307
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Lake",
+    "position": [
+     2158.27734375,
+     4400
+    ],
+    "description": ""
+   },
+   {
+    "title": "Treasure Map piece",
+    "position": [
+     623.5355984850625,
+     1092.4799769332158
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 4 start",
+    "position": [
+     3419.2148404275504,
+     3528.1092847302784
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 4 finish",
+    "position": [
+     297.5,
+     1107.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Picnic table",
+    "position": [
+     2254.183345417249,
+     1560.9783970620006
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Museum": {
+  "id": "46791",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3060,
+    3700
+   ]
+  ],
+  "description": "[[Museum]] map",
+  "markers": [
+   {
+    "title": "Dig spot 63",
+    "position": [
+     478.7112908632926,
+     1575.0803550930345
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 64",
+    "position": [
+     414.7181271659101,
+     3164.3028458098
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 22",
+    "position": [
+     1373.2897574119236,
+     619.6907053623605
+    ],
+    "description": "To unlock, order your [[Dog]] to search and dig up the key (near the southeast corner of the Museum building)."
+   },
+   {
+    "title": "Museum Owner",
+    "position": [
+     887.53125,
+     1575.0625
+    ],
+    "description": "Moves inside the Museum building after it's finished."
+   },
+   {
+    "title": "Paleontologist",
+    "position": [
+     1520.9375,
+     1387.03125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To West Highway",
+    "position": [
+     2378.08203125,
+     0.00390625
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Northern Ocean": {
+  "id": "46804",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3455,
+    3210
+   ]
+  ],
+  "description": "Northern [[Ocean]] map. Outdated: no [[Island Campground]], no beach near the [[Pirate Cave]].",
+  "markers": [
+   {
+    "title": "Pirate Cave entrance",
+    "position": [
+     3096.455731360984,
+     1306.7333316327397
+    ],
+    "description": "The entrance is underwater."
+   },
+   {
+    "title": "Dig spot 108",
+    "position": [
+     904.3895731375942,
+     2076.77261634489
+    ],
+    "description": "At the [[Island Campground]], behind a tree."
+   },
+   {
+    "title": "Dig spot 109",
+    "position": [
+     697,
+     1791
+    ],
+    "description": "Underwater, near the [[island Campground]]."
+   },
+   {
+    "title": "Dig spot 110",
+    "position": [
+     2673,
+     1295
+    ],
+    "description": "Underwater, near the beach near the [[Pirate Cave]]."
+   },
+   {
+    "title": "Island Campground",
+    "position": [
+     808.5,
+     2149
+    ],
+    "description": "Talk to the [[Ranger Duck]] to build it."
+   },
+   {
+    "title": "Ranger Duck",
+    "position": [
+     1011.8698038779495,
+     2060.8627137681924
+    ],
+    "description": "First appears on the beach, moves to the top of the island after a ferry dock is built."
+   },
+   {
+    "title": "Ferry Duck",
+    "position": [
+     812.4656915833431,
+     1892.217746455201
+    ],
+    "description": "Offers to bring people to this island."
+   },
+   {
+    "title": "Valet Duck",
+    "position": [
+     730,
+     1856
+    ],
+    "description": "Appears here after being hired near the [[Car Dealership]]. "
+   }
+  ]
+ },
+ "Map:Race Track Entrance": {
+  "id": "46831",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    8720,
+    4580
+   ]
+  ],
+  "description": "[[Race Track]] Entrance map. Outdated: no [[Automotive Customs]].",
+  "markers": [
+   {
+    "title": "Dig spot 31",
+    "position": [
+     7800,
+     1616.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 32",
+    "position": [
+     5598.5,
+     359.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 33",
+    "position": [
+     685.25,
+     3638.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 7 - Day at the Races",
+    "position": [
+     1965.5,
+     264
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 22 - Road Trip!",
+    "position": [
+     7064,
+     3896
+    ],
+    "description": "Appears only after you buy the [[Super  Car]]."
+   },
+   {
+    "title": "Tape 28 - Everybody’s Favourite Place to Be",
+    "position": [
+     5604.174794293982,
+     4191.728998873853
+    ],
+    "description": "Appears after this house is upgraded by the [[Construction Duck]]."
+   },
+   {
+    "title": "Tape 34 - Tricked Out Ride",
+    "position": [
+     2368,
+     3842
+    ],
+    "description": "Inside the [[Automotive Customs]]."
+   },
+   {
+    "title": "Car Dealership",
+    "position": [
+     7076.625,
+     4300
+    ],
+    "description": ""
+   },
+   {
+    "title": "Licensing office",
+    "position": [
+     4870.55150881294,
+     3715.139028354121
+    ],
+    "description": "Issues [[Driver License]]s."
+   },
+   {
+    "title": "Garage",
+    "position": [
+     3012.6284412452856,
+     3793.6278810658273
+    ],
+    "description": "Upgrades the land [[vehicle]]s."
+   },
+   {
+    "title": "Automotive Customs",
+    "position": [
+     1756.453244467384,
+     3846.660889654818
+    ],
+    "description": "Customizes land [[vehicle]]s."
+   },
+   {
+    "title": "Racing office",
+    "position": [
+     5217.033831594348,
+     3744.837513163956
+    ],
+    "description": "Manages [[Racing]] events."
+   },
+   {
+    "title": "Cone Zone",
+    "position": [
+     5603.4375,
+     4337.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     6644,
+     2176.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Automotive Stylist",
+    "position": [
+     2078.8939366884497,
+     3841.004035405326
+    ],
+    "description": ""
+   },
+   {
+    "title": "Car Salesman",
+    "position": [
+     7358,
+     3666
+    ],
+    "description": ""
+   },
+   {
+    "title": "Driving Instructor",
+    "position": [
+     4836.610383315986,
+     3874.945160902281
+    ],
+    "description": ""
+   },
+   {
+    "title": "Racing Coordinator",
+    "position": [
+     5107,
+     3871.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Racetrack Pro",
+    "position": [
+     4463.081226154191,
+     4119.957660583419
+    ],
+    "description": "Awards a [[Treasure Map]] piece."
+   },
+   {
+    "title": "Valet Duck",
+    "position": [
+     6174.125,
+     3540.125
+    ],
+    "description": "Can be hired here after you own at least two [[vehicle]]s."
+   },
+   {
+    "title": "Biker Dude",
+    "position": [
+     2399.9204153471424,
+     3459.1663735645907
+    ],
+    "description": "Will appear here selling his [[Chopper]] after you call his number from the [[Newspaper]] ad."
+   },
+   {
+    "title": "Driver",
+    "position": [
+     3827.5690065627814,
+     3890.147956697791
+    ],
+    "description": "Awards the [[Racing Outfit]] after you win every [[Racing]] event."
+   },
+   {
+    "title": "To Intersection",
+    "position": [
+     5923.311972021692,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "To bees secret cache",
+    "position": [
+     0,
+     589.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Race Track main area",
+    "position": [
+     4222.1328125,
+     4579.99609375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Race Track Podium",
+    "position": [
+     2903.77734375,
+     4580
+    ],
+    "description": ""
+   },
+   {
+    "title": "Fox Mischief",
+    "position": [
+     1507.9052108803126,
+     3703.118213073949
+    ],
+    "description": "Create skid marks."
+   },
+   {
+    "title": "Rabbit race 5 start",
+    "position": [
+     5621.852463823646,
+     780.9994398205417
+    ],
+    "description": ""
+   },
+   {
+    "title": "Salesman",
+    "position": [
+     7222,
+     4020
+    ],
+    "description": "Does nothing except sending packages via the [[Express Shipping Company]]."
+   },
+   {
+    "title": "ATM",
+    "position": [
+     3481.79379056256,
+     3936.1098974749166
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Race Track": {
+  "id": "46847",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    5380,
+    5460
+   ]
+  ],
+  "description": "[[Race Track]] main area map",
+  "markers": [
+   {
+    "title": "Dig spot 34",
+    "position": [
+     796.2022356160525,
+     5150.5657941628115
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 35",
+    "position": [
+     3263,
+     2735
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 36",
+    "position": [
+     4927,
+     541.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 8 - Gotta Go Fast",
+    "position": [
+     4057,
+     1636
+    ],
+    "description": "Appears only during races."
+   },
+   {
+    "title": "Spectator",
+    "position": [
+     1606.5,
+     509
+    ],
+    "description": "Buys bacon and eggs"
+   },
+   {
+    "title": "To Race Track Entrance",
+    "position": [
+     1082.29296875,
+     0.0078125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Race Track Podium",
+    "position": [
+     0,
+     796.94921875
+    ],
+    "description": ""
+   },
+   {
+    "title": "Animal Night Race",
+    "position": [
+     331.5,
+     1443.9375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 5 finish",
+    "position": [
+     4424.897459970118,
+     4975.026535733251
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Race Track Podium": {
+  "id": "46859",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    4360,
+    2520
+   ]
+  ],
+  "description": "[[Race Track]] podium area map",
+  "markers": [
+   {
+    "title": "Dig spot 37",
+    "position": [
+     1968,
+     1482
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Dig spot 38",
+    "position": [
+     1266,
+     754
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Secret cache 15",
+    "position": [
+     3142.125,
+     2169.5625
+    ],
+    "description": "To reach, drive the car away. You'll need the [[Vehicle Keys]]."
+   },
+   {
+    "title": "To Race Track main area",
+    "position": [
+     4360,
+     893.7734375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Race Track Entrance",
+    "position": [
+     3129.515625,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 11 start",
+    "position": [
+     1839.75,
+     872.5625
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Race Track Beehive": {
+  "id": "46866",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    2700,
+    2560
+   ]
+  ],
+  "description": "[[Race Track]] Beehive area map",
+  "markers": [
+   {
+    "title": "Secret cache 14",
+    "position": [
+     2094.75,
+     961.625
+    ],
+    "description": "To pass by the bees, use the car hidden in the forest to the north."
+   },
+   {
+    "title": "To Race Track Entrance",
+    "position": [
+     2700,
+     1298.609375
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Ranger Station": {
+  "id": "46886",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    6640,
+    2500
+   ]
+  ],
+  "description": "[[Ranger Station]] area map",
+  "markers": [
+   {
+    "title": "Dig spot 8",
+    "position": [
+     649,
+     2056.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 9",
+    "position": [
+     5497,
+     1492
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 10 - Ranger Danger!",
+    "position": [
+     4722,
+     1237
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     1229.5,
+     1519.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Campsites C-D",
+    "position": [
+     0,
+     1041.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "To RV Park sites A-B",
+    "position": [
+     2037.9296875,
+     2499.99609375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Lake",
+    "position": [
+     1627.4453125,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Intersection",
+    "position": [
+     6639.99609375,
+     1209.73828125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To RV Park sites A-B",
+    "position": [
+     3266.21875,
+     2499.9921875
+    ],
+    "description": ""
+   },
+   {
+    "title": "Fox Mischief",
+    "position": [
+     3628.9603893970097,
+     1572.69386970653
+    ],
+    "description": "Wake up the ranger."
+   },
+   {
+    "title": "Rabbit race 1 start",
+    "position": [
+     890.5,
+     2091.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "ATM",
+    "position": [
+     3077,
+     1818.5
+    ],
+    "description": "Later stolen by [[Construction Duck]]s and moved to [[Raccoon Shop]]."
+   },
+   {
+    "title": "Telephone",
+    "position": [
+     2807.375,
+     1677.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Vending machine",
+    "position": [
+     3164,
+     1819.5
+    ],
+    "description": "Later stolen by [[Construction Duck]]s and moved to [[Sasquatch House]]."
+   },
+   {
+    "title": "Newspaper stand",
+    "position": [
+     3261.5,
+     1816
+    ],
+    "description": "Later stolen by [[Construction Duck]]s and moved to [[Sasquatch House]]."
+   }
+  ]
+ },
+ "Map:Cave Entrance": {
+  "id": "46905",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    2540,
+    1140
+   ]
+  ],
+  "description": "[[Cave]] Entrance map",
+  "markers": [
+   {
+    "title": "Dig spot 11",
+    "position": [
+     169,
+     711.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Cave entrance",
+    "position": [
+     1293.2983027901953,
+     835.0931085813125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Cave bear",
+    "position": [
+     1065.5,
+     722
+    ],
+    "description": ""
+   },
+   {
+    "title": "To RV Park sites A-B",
+    "position": [
+     2539.984375,
+     572.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 7 start",
+    "position": [
+     618.7184335382291,
+     697.9143930311224
+    ],
+    "description": "You receive the [[Running Shoes]] here."
+   }
+  ]
+ },
+ "Map:RV Park A-B": {
+  "id": "46913",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3140,
+    2200
+   ]
+  ],
+  "description": "[[RV Park]] sites A and B map",
+  "markers": [
+   {
+    "title": "Secret cache 4",
+    "position": [
+     2869,
+     973.125
+    ],
+    "description": "Can be reached from the [[Ranger Station]] area."
+   },
+   {
+    "title": "To Ranger Station",
+    "position": [
+     1522.9921875,
+     0.0078125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ranger Station",
+    "position": [
+     2770.7578125,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "To RV Park sites C-D",
+    "position": [
+     1724.9921875,
+     2200
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Cave Entrance",
+    "position": [
+     0.0078125,
+     1475.2265625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 2 finish",
+    "position": [
+     2857,
+     764
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:RV Park C-D": {
+  "id": "46931",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    2760,
+    2200
+   ]
+  ],
+  "description": "[[RV Park]] sites C and D map",
+  "markers": [
+   {
+    "title": "Dig spot 10",
+    "position": [
+     648.7704717386573,
+     1838.12407769443
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 5",
+    "position": [
+     2342.8215427663285,
+     2122.4693920790705
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 2 - Radio Jams",
+    "position": [
+     1098.25,
+     1688.5
+    ],
+    "description": "Inside the RV. Mess with the radio outside to lure the camper out."
+   },
+   {
+    "title": "Duck who needs a hat",
+    "position": [
+     1157.6442862369386,
+     645.7210737447904
+    ],
+    "description": "Awards a [[Treasure Map]] piece. Moves to [[Sasquatch House]] area afterwards."
+   },
+   {
+    "title": "To RV Park sites A-B",
+    "position": [
+     1467.0625,
+     0.0078125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Duck's hat",
+    "position": [
+     1094.875,
+     1833.375
+    ],
+    "description": "Lure the camper out by messing with his radio outside."
+   },
+   {
+    "title": "Rabbit race 2 start",
+    "position": [
+     2176.1211191016,
+     1326.7090982012596
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Sawmill": {
+  "id": "46942",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    4930,
+    2260
+   ]
+  ],
+  "description": "[[Sawmill]] map",
+  "markers": [
+   {
+    "title": "Dig spot 41",
+    "position": [
+     4248.5,
+     462
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 42",
+    "position": [
+     3590.688234865288,
+     1761.4029919356897
+    ],
+    "description": "Behind the building."
+   },
+   {
+    "title": "Secret cache 17",
+    "position": [
+     1579.125,
+     1780.625
+    ],
+    "description": "To reach, steal the [[Worker Disguise]] in the back room and use it to pass through the \"hard hat area\"."
+   },
+   {
+    "title": "Trash Bear",
+    "position": [
+     3989.982595366567,
+     456.2164563867956
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     1157.1802474117849,
+     490.0249993622774
+    ],
+    "description": ""
+   },
+   {
+    "title": "To East Highway",
+    "position": [
+     2346.203125,
+     0.03125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 8 finish",
+    "position": [
+     3883.4304422765185,
+     1919.0878041402898
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Hot Springs": {
+  "id": "46951",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3920,
+    1780
+   ]
+  ],
+  "description": "[[Hot Springs]] map",
+  "markers": [
+   {
+    "title": "Dig spot 53",
+    "position": [
+     291.5,
+     729.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 54",
+    "position": [
+     2001.4657441485226,
+     1420.2239700131806
+    ],
+    "description": ""
+   },
+   {
+    "title": "Snow Cabin",
+    "position": [
+     2969.9368693311476,
+     1358.440515007006
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ski Mountain Middle Level",
+    "position": [
+     3920,
+     738.203125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Picnic bench",
+    "position": [
+     2654.585543430956,
+     1277.7230627986028
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Ski Mountain Lower Level": {
+  "id": "46976",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    4490,
+    1610
+   ]
+  ],
+  "description": "[[Ski Mountain]] lower level map",
+  "markers": [
+   {
+    "title": "Dig spot 43",
+    "position": [
+     477,
+     427
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 44",
+    "position": [
+     1140.5632380539012,
+     1395.1216792810583
+    ],
+    "description": "Behind the building."
+   },
+   {
+    "title": "Dig spot 45",
+    "position": [
+     3244.73624216977,
+     816.2663905322207
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 46",
+    "position": [
+     3922.144538546482,
+     901.2959809699031
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 47",
+    "position": [
+     2739.3316703166847,
+     789.1311678041869
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "Tape 20 - Sasquatch Mountain",
+    "position": [
+     3632,
+     1126
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 22 - Hot Choco",
+    "position": [
+     1135,
+     1311
+    ],
+    "description": "In room 2. Rent the room to reach."
+   },
+   {
+    "title": "Bus to the Intersection",
+    "position": [
+     349.5859375,
+     796.9296875
+    ],
+    "description": "The bus appears here if you slept at the [[Lodge]], or if you took the bus here from the [[Intersection]]."
+   },
+   {
+    "title": "Concierge",
+    "position": [
+     1348.452631722746,
+     1293.2983027901953
+    ],
+    "description": ""
+   },
+   {
+    "title": "Duck who wants a toque",
+    "position": [
+     1988.3842686965716,
+     731.8555185280767
+    ],
+    "description": "Disappears after receiving the toque."
+   },
+   {
+    "title": "Lift Ticket Seller",
+    "position": [
+     3395.89136519185,
+     327.44568240665166
+    ],
+    "description": ""
+   },
+   {
+    "title": "Lodge",
+    "position": [
+     1348.8061851133393,
+     1228.0677022257364
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     865.5,
+     429
+    ],
+    "description": ""
+   },
+   {
+    "title": "Ski Event Organizer",
+    "position": [
+     4097.9375,
+     327.515625
+    ],
+    "description": "Starts [[Skiing]] events."
+   },
+   {
+    "title": "Ski Instructor",
+    "position": [
+     2483.2706271795064,
+     340.4719151413226
+    ],
+    "description": ""
+   },
+   {
+    "title": "Ski Pro",
+    "position": [
+     2564.40625,
+     289.359375
+    ],
+    "description": "Skis in circles around the lake. Awards a [[Treasure Map]] piece."
+   },
+   {
+    "title": "Ski Shop",
+    "position": [
+     2264.8630201405117,
+     617.304219975856
+    ],
+    "description": ""
+   },
+   {
+    "title": "Ski Shop Manager",
+    "position": [
+     2152.4330419318503,
+     535.986940139403
+    ],
+    "description": ""
+   },
+   {
+    "title": "To East Highway",
+    "position": [
+     0,
+     844.015625
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ski Mountain Podium",
+    "position": [
+     4490,
+     205.1484375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Snowball Fights Arena",
+    "position": [
+     3136.1171875,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "Chairlift to Middle Level",
+    "position": [
+     3750.4375,
+     418.34375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Finish of skiing routes from Middle Level",
+    "position": [
+     2666.057730116229,
+     1548.2102974079457
+    ],
+    "description": "Cannot be entered."
+   },
+   {
+    "title": "Animal Night Race",
+    "position": [
+     694.953125,
+     1136.4765625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 6 start",
+    "position": [
+     1431,
+     1430
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 6 finish",
+    "position": [
+     3753.853124624084,
+     1109.2737629863964
+    ],
+    "description": ""
+   },
+   {
+    "title": "Telephone",
+    "position": [
+     1349,
+     1379
+    ],
+    "description": ""
+   },
+   {
+    "title": "Newspaper stand",
+    "position": [
+     1435,
+     1379
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Ski Mountain Middle Level": {
+  "id": "46983",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    6060,
+    2700
+   ]
+  ],
+  "description": "[[Ski Mountain]] middle level map",
+  "markers": [
+   {
+    "title": "Vitamin C Enthusiast",
+    "position": [
+     3914.125,
+     1547.875
+    ],
+    "description": ""
+   },
+   {
+    "title": "Chairlift to Lower Level",
+    "position": [
+     3126.826186406913,
+     886.7119036079305
+    ],
+    "description": ""
+   },
+   {
+    "title": "Easy Run skiing route to Lower Level",
+    "position": [
+     2408.4056967213805,
+     440.1739712886258
+    ],
+    "description": ""
+   },
+   {
+    "title": "Terrain park skiing route to Lower Level",
+    "position": [
+     3961.5,
+     414.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Chairlift to Upper Level",
+    "position": [
+     5004.548243847789,
+     2033.7937823008951
+    ],
+    "description": ""
+   },
+   {
+    "title": "Finish of skiing routes from Upper Level",
+    "position": [
+     5513.311572911511,
+     2234.45742854949
+    ],
+    "description": "Cannot be entered."
+   },
+   {
+    "title": "To Hot Springs",
+    "position": [
+     0,
+     1626.640625
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Ski Mountain Podium": {
+  "id": "46992",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3440,
+    1660
+   ]
+  ],
+  "description": "[[Ski Mountain]] podium area map. Outdated: no [[Dirt Racing|Snow Rally]] Track connection.",
+  "markers": [
+   {
+    "title": "Dig spot 50",
+    "position": [
+     2589.5,
+     1243.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Ski Mountain Lower Level",
+    "position": [
+     0,
+     722
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Snow Rally Track",
+    "position": [
+     3439.9921875,
+     686.3515625
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Snowball Fights Arena": {
+  "id": "47004",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    6600,
+    2840
+   ]
+  ],
+  "description": "[[Snowball Fights Arena]] map",
+  "markers": [
+   {
+    "title": "Dig spot 48",
+    "position": [
+     643.4671708797582,
+     2509.8755198216504
+    ],
+    "description": "Behind the wall."
+   },
+   {
+    "title": "Dig spot 49",
+    "position": [
+     5863.506206294148,
+     962.0187758042979
+    ],
+    "description": ""
+   },
+   {
+    "title": "Snowball Manager",
+    "position": [
+     3310.850726210712,
+     2303.488728062827
+    ],
+    "description": "Starts [[Snowball Fights]] events."
+   },
+   {
+    "title": "To Ski Mountain Lower Level",
+    "position": [
+     3632.02734375,
+     2839.99609375
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Ski Mountain Top Level": {
+  "id": "47018",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    3500,
+    4160
+   ]
+  ],
+  "description": "[[Ski Mountain]] top level map",
+  "markers": [
+   {
+    "title": "Ski Mountain Cave entrance",
+    "position": [
+     2967.19683055405,
+     3831.6348705546043
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 21 - FreeSki",
+    "position": [
+     159.09902576697317,
+     1000.909648769558
+    ],
+    "description": "Appears after you win an Amateur [[Skiing]] event."
+   },
+   {
+    "title": "Summit Hut",
+    "position": [
+     2765,
+     1997
+    ],
+    "description": ""
+   },
+   {
+    "title": "Chairlift to Middle Level",
+    "position": [
+     1631.825674283255,
+     886.8886803032271
+    ],
+    "description": ""
+   },
+   {
+    "title": "Cliff Jumper skiing route to Middle Level",
+    "position": [
+     877,
+     498
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tough Stuff skiing route to Middle Level",
+    "position": [
+     2342,
+     442
+    ],
+    "description": ""
+   },
+   {
+    "title": "Duck's toque",
+    "position": [
+     2600.031634422935,
+     1865.3476887701122
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 12 finish",
+    "position": [
+     3317.745017327281,
+     844.9926035179242
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Strip Mall": {
+  "id": "47034",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    5780,
+    2940
+   ]
+  ],
+  "description": "[[Strip Mall]] map. Outdated: no [[Express Shipping Company]], no [[Electronics Store]], no [[Hospital]], no [[Fire Station]].",
+  "markers": [
+   {
+    "title": "Tape 38 - TV Guide",
+    "position": [
+     4276,
+     44
+    ],
+    "description": "Inside the [[Electronics Store]]."
+   },
+   {
+    "title": "Tape 39 - Weather Channel",
+    "position": [
+     4268,
+     228
+    ],
+    "description": "Inside the [[Electronics Store]]."
+   },
+   {
+    "title": "Backpack Salesman",
+    "position": [
+     3879.1878015893994,
+     2162.3325368684623
+    ],
+    "description": ""
+   },
+   {
+    "title": "Backpack Supply Co",
+    "position": [
+     3686.147650325472,
+     2301.9861261528054
+    ],
+    "description": ""
+   },
+   {
+    "title": "Camera Club",
+    "position": [
+     2767.28125,
+     2302.59375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Camera Club Leader",
+    "position": [
+     2909.5,
+     2169.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Delivery Supervisor",
+    "position": [
+     3484.622217687306,
+     214.96046148071042
+    ],
+    "description": ""
+   },
+   {
+    "title": "Electronics Salesman",
+    "position": [
+     4429.316877352533,
+     113.1370849898476
+    ],
+    "description": ""
+   },
+   {
+    "title": "Electronics Store",
+    "position": [
+     4270.924958366747,
+     390.32294321497426
+    ],
+    "description": ""
+   },
+   {
+    "title": "Express Shipping Company",
+    "position": [
+     3004.3199365663436,
+     433.6332335626502
+    ],
+    "description": ""
+   },
+   {
+    "title": "Furniture Salesman",
+    "position": [
+     4641.448911708499,
+     2532.8564902102135
+    ],
+    "description": ""
+   },
+   {
+    "title": "Furniture Warehouse",
+    "position": [
+     4648.519979520363,
+     2277.5909422018694
+    ],
+    "description": ""
+   },
+   {
+    "title": "Pet Shop",
+    "position": [
+     3230.7708832413355,
+     2302.162902848102
+    ],
+    "description": ""
+   },
+   {
+    "title": "Pet Shop Owner",
+    "position": [
+     3350.2719292618617,
+     2171.524925023887
+    ],
+    "description": ""
+   },
+   {
+    "title": "To West Highway",
+    "position": [
+     5780,
+     725.03125
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Town",
+    "position": [
+     0,
+     724.7844507162112
+    ],
+    "description": ""
+   },
+   {
+    "title": "To River",
+    "position": [
+     1103.5,
+     0
+    ],
+    "description": ""
+   },
+   {
+    "title": "ATM",
+    "position": [
+     4244.5,
+     2046.4453125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Newspaper stand",
+    "position": [
+     4161.2265625,
+     2041.4296875
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Sturgeon Lake": {
+  "id": "47047",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    2340,
+    1880
+   ]
+  ],
+  "description": "[[Sturgeon Lake]] map. Outdated: no [[River]] connection.",
+  "markers": [
+   {
+    "title": "Dig spot 6",
+    "position": [
+     1697.4098282383072,
+     689.782665047477
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 7",
+    "position": [
+     1035.2043276571058,
+     350.7249634685276
+    ],
+    "description": "Underwater."
+   },
+   {
+    "title": "To Campsites C-D",
+    "position": [
+     1163.53125,
+     1879.984375
+    ],
+    "description": ""
+   },
+   {
+    "title": "To River",
+    "position": [
+     1108.7434329005066,
+     0
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Town": {
+  "id": "47086",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    6470,
+    3210
+   ]
+  ],
+  "description": "[[Town]] map. Outdated: no [[Port]] connection, no [[Secret Cache]] behind the [[R Corp]], no [[Spaghetti Hotline]].",
+  "markers": [
+   {
+    "title": "Dig spot 65",
+    "position": [
+     3809.891337033118,
+     330.57242020471097
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 66",
+    "position": [
+     3103.75,
+     840
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 67",
+    "position": [
+     437.5,
+     1032
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 68",
+    "position": [
+     227,
+     3020.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 69",
+    "position": [
+     4254.5,
+     2823.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 70",
+    "position": [
+     4703.409143409969,
+     2123.2648872079053
+    ],
+    "description": ""
+   },
+   {
+    "title": "Dig spot 71",
+    "position": [
+     5540.125,
+     2497.375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Sewers entrance",
+    "position": [
+     2831.255551870936,
+     2270.519874390004
+    ],
+    "description": ""
+   },
+   {
+    "title": "Secret cache 23",
+    "position": [
+     5858.9984005640845,
+     2269.9011559564656
+    ],
+    "description": "Open late at night (after 4 AM). Use [[Energy Drink]]s or beverages from the [[Cafe]] to stay up late. A [[Wrist Watch]] may be useful to keep track of the time."
+   },
+   {
+    "title": "Secret cache 24",
+    "position": [
+     1382.625,
+     790
+    ],
+    "description": "Open early in the morning (before 9 AM). Sleep in an [[Apartment]] or in the [[Marina Cabin]] to get to the cache in time."
+   },
+   {
+    "title": "Secret cache 25",
+    "position": [
+     1394.484375,
+     2727.765625
+    ],
+    "description": "Go through the [[Sewers]] to get here. The code for the door to R Corp cellar is 3371."
+   },
+   {
+    "title": "Secret cache 26",
+    "position": [
+     2935.907355486545,
+     2132.6340520586273
+    ],
+    "description": "Inside the [[Arcade]]. To unlock, win all 4 games and buy the key from the [[Arcade Associate]]."
+   },
+   {
+    "title": "Town Hall elevator",
+    "position": [
+     799.0306627407987,
+     1953.7360364184308
+    ],
+    "description": "To floors B2, B1, 2, 3."
+   },
+   {
+    "title": "R Corp elevator",
+    "position": [
+     1351.5,
+     2213.75
+    ],
+    "description": "To floors B1, 2, 3, 4, 5, 6."
+   },
+   {
+    "title": "Apartments elevator",
+    "position": [
+     2382.949852598665,
+     2015.2543263816603
+    ],
+    "description": "To floor 2."
+   },
+   {
+    "title": "Police Station elevator ",
+    "position": [
+     2767.6159415641473,
+     943.2804461028545
+    ],
+    "description": "To floor 2."
+   },
+   {
+    "title": "Pump room entrance",
+    "position": [
+     4198.092959904532,
+     588.3128419472075
+    ],
+    "description": "Opens after [[Storyline]] chapter 3."
+   },
+   {
+    "title": "To Sewers",
+    "position": [
+     1545.735423673793,
+     2687.005768508881
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tape 14 - Sasquatch Valley",
+    "position": [
+     2853.4375,
+     1813.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Strip Mall, Fire Station, and Hospital",
+    "position": [
+     6469.993902226542,
+     1690.7586050777713
+    ],
+    "description": ""
+   },
+   {
+    "title": "To Marina",
+    "position": [
+     3438.94140625,
+     0.0078125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Apartment",
+    "position": [
+     2383.8125,
+     1932.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Arcade",
+    "position": [
+     2852.4245611327083,
+     1947.6372404306967
+    ],
+    "description": ""
+   },
+   {
+    "title": "Arcade Associate",
+    "position": [
+     2768.3230483453335,
+     2136.8766927457464
+    ],
+    "description": ""
+   },
+   {
+    "title": "Bank",
+    "position": [
+     2189.59375,
+     1932.28125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Bank Manager",
+    "position": [
+     2239,
+     2269
+    ],
+    "description": ""
+   },
+   {
+    "title": "Barista",
+    "position": [
+     3117,
+     2136
+    ],
+    "description": ""
+   },
+   {
+    "title": "Cafe",
+    "position": [
+     3110.6875,
+     1960.125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Clothing Store",
+    "position": [
+     2578.2881009014486,
+     1927.9266389051218
+    ],
+    "description": ""
+   },
+   {
+    "title": "Clothing Store Owner",
+    "position": [
+     2643.5,
+     2179.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Diner",
+    "position": [
+     4206,
+     1409.125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Diner Manager",
+    "position": [
+     4099.75,
+     1501.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Editor in Chief",
+    "position": [
+     2429.75,
+     1207.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Gas Station Attendant",
+    "position": [
+     5082.5,
+     2479.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "HR Manager",
+    "position": [
+     1566,
+     2157
+    ],
+    "description": ""
+   },
+   {
+    "title": "Halloween Jack",
+    "position": [
+     3941.5,
+     1268.5
+    ],
+    "description": "Appears here during [[Halloween]]."
+   },
+   {
+    "title": "Winter Jack",
+    "position": [
+     3824,
+     1385.5
+    ],
+    "description": "Appears here during [[Winter Holidays]]."
+   },
+   {
+    "title": "Newspaper building",
+    "position": [
+     2299,
+     1366
+    ],
+    "description": ""
+   },
+   {
+    "title": "Police Station",
+    "position": [
+     2645.551633461819,
+     812.3773032356947
+    ],
+    "description": ""
+   },
+   {
+    "title": "R Corp",
+    "position": [
+     1469.3125,
+     2006.1875
+    ],
+    "description": ""
+   },
+   {
+    "title": "Receptionist",
+    "position": [
+     1354,
+     2022.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Spaghetti Entrepreneur",
+    "position": [
+     2078.75,
+     1917.75
+    ],
+    "description": "Moves to [[Spaghetti Hotline]] kitchen after the initial investment."
+   },
+   {
+    "title": "Spaghetti Hotline",
+    "position": [
+     3165.25,
+     2396.5
+    ],
+    "description": "Opens after you give the initial investment to [[Spaghetti Entrepreneur]] at the [[Bank]]."
+   },
+   {
+    "title": "Stop and Snack",
+    "position": [
+     5203,
+     2417.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Supermarket",
+    "position": [
+     4281.178006693952,
+     2458.2567247950324
+    ],
+    "description": ""
+   },
+   {
+    "title": "Taxi Driver",
+    "position": [
+     911.25,
+     2504.75
+    ],
+    "description": "Gives you his vehicle after you earn good Taxi Rating."
+   },
+   {
+    "title": "Town Hall",
+    "position": [
+     714.5976936497425,
+     1967.5025215646563
+    ],
+    "description": ""
+   },
+   {
+    "title": "Virtual Boy",
+    "position": [
+     683,
+     2760.5
+    ],
+    "description": "Visible only with [[VR Goggles]]."
+   },
+   {
+    "title": "To Port",
+    "position": [
+     0,
+     1694.375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Fox Mischief",
+    "position": [
+     382,
+     1585.25
+    ],
+    "description": "Scare 5 townsfolk."
+   },
+   {
+    "title": "Fox Mischief",
+    "position": [
+     3241.289096611485,
+     2272.0224763000256
+    ],
+    "description": "Disgust 8 townsfolk. Available only after completing the Town scaring mischief."
+   },
+   {
+    "title": "Animal Night Race",
+    "position": [
+     2150.125,
+     3131.125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 10 start",
+    "position": [
+     3063.25,
+     750.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 10 finish",
+    "position": [
+     6055.662474081592,
+     2237.6394090648296
+    ],
+    "description": ""
+   },
+   {
+    "title": "Rabbit race 12 start",
+    "position": [
+     1332.25,
+     2151.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Printing Operator",
+    "position": [
+     2111,
+     1277
+    ],
+    "description": "Allows you to edit the tomorrow's [[Newspaper]] after completing all 41 [[Newspaper Photo Requests]]."
+   },
+   {
+    "title": "Bank Teller",
+    "position": [
+     2184,
+     2100
+    ],
+    "description": "Cashes the [[paycheck]]s and resets the bank card's PIN."
+   },
+   {
+    "title": "ATM",
+    "position": [
+     2251.546875,
+     1891.96875
+    ],
+    "description": ""
+   },
+   {
+    "title": "Telephone",
+    "position": [
+     3646.218214275344,
+     1476.3726678567748
+    ],
+    "description": ""
+   },
+   {
+    "title": "Newspaper stand",
+    "position": [
+     2220.36328125,
+     1175.4609375
+    ],
+    "description": ""
+   },
+   {
+    "title": "Newspaper stand",
+    "position": [
+     4415.4375,
+     2316.8125
+    ],
+    "description": ""
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     5192.992201034004,
+     2251.4279912979673
+    ],
+    "description": "Can vary location on some days. "
+   },
+   {
+    "title": "Taxi Passengers",
+    "position": [
+     4293.552375364717,
+     1787.565942839592
+    ],
+    "description": "Can vary location on specific days, but this is a common spot. "
+   },
+   {
+    "title": "Taxi passenger",
+    "position": [
+     3586.445594178169,
+     1363.3018741276635
+    ],
+    "description": "Can vary location on some days, but this is a common spot. "
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     2777.5154365007584,
+     565.6854249492379
+    ],
+    "description": "Can vary location on some days. "
+   },
+   {
+    "title": "Taxi passenger",
+    "position": [
+     3739.180658914463,
+     2296.6828252939063
+    ],
+    "description": "Can vary location on some days. "
+   },
+   {
+    "title": "Taxi passenger",
+    "position": [
+     3040.5591591021544,
+     1849.7913395840083
+    ],
+    "description": "Can vary depending on day. "
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     1448.1546878700492,
+     1821.5070683365464
+    ],
+    "description": "Can vary location depending on day. "
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     424.2640687119285,
+     1813.0217869623077
+    ],
+    "description": "Can vary location depending on day. "
+   },
+   {
+    "title": "Taxi Passenger",
+    "position": [
+     2042.1243840667491,
+     2780.3438636255046
+    ],
+    "description": "Can vary location depending on day"
+   },
+   {
+    "title": "Taxi passenger",
+    "position": [
+     3603.4161569266457,
+     2438.1041815312155
+    ],
+    "description": "Csn vary location depending on day"
+   }
+  ]
+ },
+ "Map:Farm Valley": {
+  "id": "60689",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    1364,
+    530
+   ]
+  ],
+  "description": "",
+  "markers": [
+   {
+    "title": "East Highway",
+    "position": [
+     15,
+     472
+    ],
+    "description": ""
+   },
+   {
+    "title": "Produce Market",
+    "position": [
+     979.3428919433683,
+     128.33988078535836
+    ],
+    "description": "Buy fresh crops here. You can't steal anything."
+   },
+   {
+    "title": "Motel",
+    "position": [
+     1103.4401320416073,
+     124.09724009823908
+    ],
+    "description": "A place to crash for the night. Cost 20 coins no matter which room."
+   },
+   {
+    "title": "Gas station ",
+    "position": [
+     1252.993216262562,
+     112.42997820866105
+    ],
+    "description": "Attendant will pump the gas for you. You can go inside and get some snacks or Soda."
+   },
+   {
+    "title": "Gas station attendant ",
+    "position": [
+     1262,
+     123.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Farm supply store",
+    "position": [
+     1116,
+     216.75
+    ],
+    "description": "Buy seeds with packs of 25. "
+   },
+   {
+    "title": "Tractor dealership",
+    "position": [
+     999.8489885977781,
+     288.4995667241114
+    ],
+    "description": "Buy additional features to your tractor. Can only be purchased once you get 8 Grandma stars."
+   },
+   {
+    "title": "Telephone",
+    "position": [
+     1109.8040930722862,
+     129.57731765243483
+    ],
+    "description": ""
+   },
+   {
+    "title": "Farm (Grandma’s house)",
+    "position": [
+     1107.6827727287266,
+     411.53614665057063
+    ],
+    "description": ""
+   },
+   {
+    "title": "Outhouse",
+    "position": [
+     1221.5269644997607,
+     292.0351006300441
+    ],
+    "description": ""
+   },
+   {
+    "title": "Picnic bench",
+    "position": [
+     1211.4506928678525,
+     127.1024439182819
+    ],
+    "description": ""
+   },
+   {
+    "title": "Bus stop",
+    "position": [
+     1038.25,
+     126.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe zone",
+    "position": [
+     674.5,
+     77.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Picnic bench",
+    "position": [
+     907.2180002623404,
+     113.1370849898476
+    ],
+    "description": ""
+   },
+   {
+    "title": "Picnic bench",
+    "position": [
+     905.0966799187808,
+     100.76271631908301
+    ],
+    "description": ""
+   },
+   {
+    "title": "Manure Lagoon",
+    "position": [
+     1203.8492949700972,
+     235.46655813512032
+    ],
+    "description": "A place to get fertilizer and manure for your crops. "
+   },
+   {
+    "title": "Produce Market Owner",
+    "position": [
+     959.8974554607382,
+     160.86679271993955
+    ],
+    "description": ""
+   },
+   {
+    "title": "Motel Clerk",
+    "position": [
+     1098.8439379638949,
+     146.28271535796702
+    ],
+    "description": ""
+   },
+   {
+    "title": "Gas Station Worker",
+    "position": [
+     1250.164789137816,
+     148.49242404917496
+    ],
+    "description": ""
+   },
+   {
+    "title": "Farm Supply Owner",
+    "position": [
+     1131.0172965078827,
+     272.94321753800733
+    ],
+    "description": ""
+   },
+   {
+    "title": "Manure Manager",
+    "position": [
+     1159.6551211459378,
+     238.2949852598665
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tractor Saleswoman",
+    "position": [
+     997.3741148636252,
+     315.3696244092002
+    ],
+    "description": ""
+   },
+   {
+    "title": "Old Barn Road- cassette tape",
+    "position": [
+     1054,
+     250
+    ],
+    "description": ""
+   },
+   {
+    "title": "Mushroom cave entrance/exit. ",
+    "position": [
+     335.3703782732154,
+     209.30360723121805
+    ],
+    "description": "Will be updated soon with the new map soon"
+   }
+  ]
+ },
+ "Map:Farm": {
+  "id": "60756",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    798,
+    540
+   ]
+  ],
+  "description": "",
+  "markers": [
+   {
+    "title": "Farm Valley",
+    "position": [
+     224,
+     2
+    ],
+    "description": ""
+   },
+   {
+    "title": "Grandma",
+    "position": [
+     116.5,
+     257.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Greenhouse",
+    "position": [
+     519.1931540862225,
+     357.44247788979976
+    ],
+    "description": ""
+   },
+   {
+    "title": "Mushroom cave",
+    "position": [
+     80.75,
+     477.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Barn",
+    "position": [
+     297.7803432271848,
+     356.02826432742665
+    ],
+    "description": ""
+   },
+   {
+    "title": "Grandma’s house",
+    "position": [
+     148.875,
+     257.625
+    ],
+    "description": ""
+   },
+   {
+    "title": "Trailer",
+    "position": [
+     114.375,
+     202.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Crop field ",
+    "position": [
+     415.5,
+     247.5
+    ],
+    "description": ""
+   },
+   {
+    "title": "Construction Duck",
+    "position": [
+     86.39216113451067,
+     340.1183617507293
+    ],
+    "description": ""
+   },
+   {
+    "title": "Crop Warehouse",
+    "position": [
+     153.4421715174808,
+     355.05599250329516
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Raccoon Club": {
+  "id": "65368",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    1597,
+    1338
+   ]
+  ],
+  "description": "",
+  "markers": [
+   {
+    "title": "Quartermaster Duck",
+    "position": [
+     497.5,
+     713
+    ],
+    "description": "Sells camping gear."
+   },
+   {
+    "title": "Camping duck",
+    "position": [
+     297.5,
+     452.5
+    ],
+    "description": "Helps retrieve lost camping gear."
+   },
+   {
+    "title": "Camping duck",
+    "position": [
+     587.2521817754276,
+     450.780573006424
+    ],
+    "description": ""
+   },
+   {
+    "title": "Raccoon club badge book",
+    "position": [
+     789.6614978900769,
+     693.671752344003
+    ],
+    "description": "Shows Sasquatch’s current badges."
+   },
+   {
+    "title": "Raccoon",
+    "position": [
+     937.623591853362,
+     654.0737725975564
+    ],
+    "description": ""
+   },
+   {
+    "title": "ATM",
+    "position": [
+     312.5,
+     974.75
+    ],
+    "description": ""
+   },
+   {
+    "title": "Fashion duck",
+    "position": [
+     1020.25,
+     995
+    ],
+    "description": ""
+   }
+  ]
+ },
+ "Map:Island Campground": {
+  "id": "65394",
+  "bounds": [
+   [
+    0,
+    0
+   ],
+   [
+    2420,
+    1982
+   ]
+  ],
+  "description": "",
+  "markers": [
+   {
+    "title": "Valet Duck",
+    "position": [
+     929.8125,
+     387.25
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tent B",
+    "position": [
+     918.8852621519185,
+     979.3428919433683
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tent C",
+    "position": [
+     540.5,
+     1328
+    ],
+    "description": ""
+   },
+   {
+    "title": "Tent A",
+    "position": [
+     1088,
+     1367
+    ],
+    "description": ""
+   },
+   {
+    "title": "Safe",
+    "position": [
+     1842.3667183815494,
+     1494.8237354283613
+    ],
+    "description": ""
+   },
+   {
+    "title": "Guest book",
+    "position": [
+     1772.3631470440812,
+     1496.945055771921
+    ],
+    "description": ""
+   },
+   {
+    "title": "Cooler",
+    "position": [
+     1631.295344197365,
+     1604.0717331216829
+    ],
+    "description": ""
+   },
+   {
+    "title": "Ferry duck",
+    "position": [
+     1525.229327019383,
+     241.1234123846127
+    ],
+    "description": ""
+   },
+   {
+    "title": "Picnic bench",
+    "position": [
+     1556.342025391591,
+     1490.9346481318353
+    ],
+    "description": ""
+   },
+   {
+    "title": "Outhouse",
+    "position": [
+     2043.5385976291223,
+     1444.2656005735232
+    ],
+    "description": ""
+   }
+  ]
+ }
+}

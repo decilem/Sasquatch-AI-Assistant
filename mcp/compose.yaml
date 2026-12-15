@@ -1,0 +1,14 @@
+services:
+  game-guide-mcp:
+    image: node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
+    user: "1001:1001"
+    working_dir: /tmp
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - ./src:/app/src:ro
+      - ./secrets:/keys:ro
+    command: ["node", "/app/src/mcp/client.mjs"]
+    restart: unless-stopped

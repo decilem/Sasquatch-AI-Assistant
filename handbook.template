@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>大脚怪攻略手册</title>
+<style>
+body{background:#f8f5eb;color:#163c32;font:16px/1.65 system-ui;margin:auto;padding:24px;max-width:900px}header{background:#123d33;color:#fff7df;border-radius:22px;padding:25px}small{color:#8a5317}header small{color:#ffcf74;letter-spacing:2px}h1,h3,p{margin:5px 0}nav{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0}button,input{font:inherit;border-radius:12px;border:1px solid #b6bbad;padding:9px 15px;background:white;color:inherit}button{cursor:pointer}button.active{background:#174938;color:white}input[type=search]{width:100%;box-sizing:border-box}article,details{background:white;margin:10px 0;padding:14px 18px;border-radius:14px}summary,label{cursor:pointer}label{display:block;border-bottom:1px solid #eee;padding:8px 0}input:checked+span{text-decoration:line-through;color:#799084}input[type=checkbox]{accent-color:#174938;width:18px;height:18px;vertical-align:middle;margin-right:12px}a{color:#26644b}footer{margin:30px 0;font-size:13px}#stat{font-weight:bold;margin-top:15px}summary{font-weight:bold}details p{overflow-wrap:anywhere}
+</style><header><small>SNEAKY SASQUATCH　/　FIELD GUIDE</small><h1>大脚怪攻略手册</h1>第四章 · 从竞选总部到市政厅</header>
+<nav id="tabs"></nav><input type="search" id="q" placeholder="搜本栏攻略，例如 握手、billboard、围栏上的洞"><div id="stat"></div><main></main><footer>资料来自 <a href="https://archive.org/details/miraheze-wiki-sneakysasquatchwiki-20260612">Sneaky Sasquatch Wiki 贡献者，2026-06-12 存档</a>。英文内容经清理，中文为机器辅助整理，游戏显示优先。条目链接可查看来源修订。另参照 <a href="https://sneaky-sasquatch.fandom.com/wiki/Mayoral_Election">Fandom 竞选攻略</a>。仅在本机保存勾选进度。</footer>
+<script>
+const db=__DATA__, $=s=>document.querySelector(s),main=$('main'),q=$('#q'),stat=$('#stat')
+const labels=['竞选任务','15 块小牌','摄影任务','全部条目']
+const signs=db.signs.flatMap((s,i)=>i===8?[]:[1,7,10].includes(i)?s.zh.replace('，赛道','；赛道').replace('，去港口','；去港口').replace('，墨西哥','；墨西哥').split('；').map(z=>({...s,zh:z})): [s]).flatMap(s=>s.zh.includes('两根')?[1,2].map(i=>({...s,zh:s.zh+' · '+i+'/2'})):[s])
+const groups=[db.cards,signs,db.docs.filter(x=>x.level),db.docs.filter(x=>!x.level)]
+let mode=0,progress={}
+try{progress=JSON.parse(localStorage.sasElection||'{}')}catch{}
+function add(parent,tag,text){let el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+function norm(x){return x.toLowerCase().replace(/[^a-z0-9一-龥]/g,'')}
+function show(){
+ main.replaceChildren()
+ const items=groups[mode],key=norm(q.value)
+ let count=0
+ items.forEach((x,i)=>{
+ if(key&&![x.t,x.cn,x.zh,x.en,...x.a].some(v=>v&&norm(v).includes(key)))return
+ count++
+ if(mode===1){
+ let l=add(main,'label',''),c=add(l,'input','');c.type='checkbox';c.checked=!!progress[i]
+ add(l,'span',(i+1)+'. '+x.zh);add(l,'small','  '+x.en)
+ c.onchange=()=>{progress[i]=c.checked;try{localStorage.sasElection=JSON.stringify(progress)}catch{}update()};return
+ }
+ if(!mode){let a=add(main,'article','');add(a,'h3',x.t);add(a,'p',x.zh);add(a,'small',x.en);return}
+ let d=add(main,'details','');add(d,'summary',(x.level?'Lv.'+x.level+' · ':'')+x.cn+' / '+x.t);add(d,'p',x.zh)
+ d.ontoggle=()=>{if(!d.open||d.querySelector('a'))return;add(d,'p',x.b);let a=add(d,'a','查看原条目');a.href='https://sneakysasquatch.miraheze.org/w/index.php?oldid='+Number(x.id)}
+ })
+ function update(){stat.textContent=mode===1?'已找到 '+Object.values(progress).filter(Boolean).length+' / 15　·　总部每次取 5 块':count+' / '+items.length+' 条'}
+ update()
+}
+labels.forEach((s,i)=>{let b=add($('#tabs'),'button',s);b.onclick=()=>{mode=i;q.value='';for(let x of $('#tabs').children)x.className=x===b?'active':'';show()}})
+q.oninput=show;$('#tabs button').click()
+</script></html>
