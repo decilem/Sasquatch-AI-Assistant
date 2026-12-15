@@ -7,6 +7,7 @@
 #include "esp_log.h"
 #include "esp_timer.h"
 #include "cJSON.h"
+#include "wifi_manager.h"
 #include "bsp/esp-bsp.h"
 #include "esp_mn_iface.h"
 #include "esp_mn_models.h"
@@ -30,8 +31,7 @@
 #endif
 
 LV_IMG_DECLARE(img_app_sasquatch);
-LV_FONT_DECLARE(font_puhui_basic_30_4);
-LV_FONT_DECLARE(font_puhui_basic_20_4);
+LV_FONT_DECLARE(font_puhui_20_4);
 
 namespace esp_brookesia::apps {
 
@@ -46,7 +46,7 @@ SasquatchApp *SasquatchApp::requestInstance(bool use_status_bar, bool use_naviga
 }
 
 SasquatchApp::SasquatchApp(bool use_status_bar, bool use_navigation_bar)
-    : App("大脚怪助手", &img_app_sasquatch, false, use_status_bar, use_navigation_bar)
+    : App("Sasquatch", &img_app_sasquatch, false, use_status_bar, use_navigation_bar)
 {
 }
 
@@ -108,15 +108,18 @@ void SasquatchApp::buildUi()
     lv_image_set_src(icon, &img_app_sasquatch);
 
     lv_obj_t *prompt_lbl = lv_label_create(idle_panel_);
-    lv_obj_set_style_text_font(prompt_lbl, &font_puhui_basic_30_4, 0);
+    lv_obj_set_style_text_font(prompt_lbl, &font_puhui_20_4, 0);
     lv_obj_set_style_text_color(prompt_lbl, lv_color_hex(0xFFFFFF), 0);
     lv_obj_set_style_text_align(prompt_lbl, LV_TEXT_ALIGN_CENTER, 0);
     lv_label_set_text(prompt_lbl, "请说：“你好大脚怪”");
 
     lv_obj_t *sub_lbl = lv_label_create(idle_panel_);
-    lv_obj_set_style_text_font(sub_lbl, &font_puhui_basic_20_4, 0);
+    lv_obj_set_style_text_font(sub_lbl, &font_puhui_20_4, 0);
     lv_obj_set_style_text_color(sub_lbl, lv_color_hex(0x8CA0C4), 0);
-    lv_label_set_text(sub_lbl, "也可以轻点屏幕直接提问");
+    lv_obj_set_style_text_align(sub_lbl, LV_TEXT_ALIGN_CENTER, 0);
+    lv_label_set_text(sub_lbl, WifiManager::GetInstance().IsConnected()
+                                   ? "Wi-Fi 已连接 · 轻点屏幕也可提问"
+                                   : "未连网：请连热点 Sasquatch 配网");
 
     // ==================== 2. LISTENING / THINKING PANEL (Siri Style) ====================
     listen_panel_ = lv_obj_create(root_);
@@ -171,7 +174,7 @@ void SasquatchApp::buildUi()
     }
 
     listen_hint_label_ = lv_label_create(listen_panel_);
-    lv_obj_set_style_text_font(listen_hint_label_, &font_puhui_basic_30_4, 0);
+    lv_obj_set_style_text_font(listen_hint_label_, &font_puhui_20_4, 0);
     lv_obj_set_style_text_color(listen_hint_label_, lv_color_hex(0xFFFFFF), 0);
     lv_obj_align(listen_hint_label_, LV_ALIGN_CENTER, 0, 75);
     lv_label_set_text(listen_hint_label_, "我在听，请说...");
@@ -179,7 +182,7 @@ void SasquatchApp::buildUi()
     listen_asr_label_ = lv_label_create(listen_panel_);
     lv_obj_set_width(listen_asr_label_, 420);
     lv_label_set_long_mode(listen_asr_label_, LV_LABEL_LONG_WRAP);
-    lv_obj_set_style_text_font(listen_asr_label_, &font_puhui_basic_20_4, 0);
+    lv_obj_set_style_text_font(listen_asr_label_, &font_puhui_20_4, 0);
     lv_obj_set_style_text_color(listen_asr_label_, lv_color_hex(0xA6D8FF), 0);
     lv_obj_set_style_text_align(listen_asr_label_, LV_TEXT_ALIGN_CENTER, 0);
     lv_obj_align(listen_asr_label_, LV_ALIGN_CENTER, 0, 130);
@@ -202,7 +205,7 @@ void SasquatchApp::buildUi()
     ans_question_label_ = lv_label_create(answer_panel_);
     lv_obj_set_width(ans_question_label_, LV_PCT(100));
     lv_label_set_long_mode(ans_question_label_, LV_LABEL_LONG_WRAP);
-    lv_obj_set_style_text_font(ans_question_label_, &font_puhui_basic_20_4, 0);
+    lv_obj_set_style_text_font(ans_question_label_, &font_puhui_20_4, 0);
     lv_obj_set_style_text_color(ans_question_label_, lv_color_hex(0x7CC4FF), 0);
     lv_label_set_text(ans_question_label_, "");
 
@@ -217,14 +220,14 @@ void SasquatchApp::buildUi()
     ans_body_label_ = lv_label_create(scroll_box);
     lv_obj_set_width(ans_body_label_, LV_PCT(100));
     lv_label_set_long_mode(ans_body_label_, LV_LABEL_LONG_WRAP);
-    lv_obj_set_style_text_font(ans_body_label_, &font_puhui_basic_30_4, 0);
+    lv_obj_set_style_text_font(ans_body_label_, &font_puhui_20_4, 0);
     lv_obj_set_style_text_color(ans_body_label_, lv_color_hex(0xFFFFFF), 0);
     lv_obj_set_style_text_line_space(ans_body_label_, 8, 0);
     lv_label_set_text(ans_body_label_, "");
 
     ans_footer_label_ = lv_label_create(answer_panel_);
     lv_obj_set_width(ans_footer_label_, LV_PCT(100));
-    lv_obj_set_style_text_font(ans_footer_label_, &font_puhui_basic_20_4, 0);
+    lv_obj_set_style_text_font(ans_footer_label_, &font_puhui_20_4, 0);
     lv_obj_set_style_text_color(ans_footer_label_, lv_color_hex(0x6B7D9E), 0);
     lv_obj_set_style_text_align(ans_footer_label_, LV_TEXT_ALIGN_CENTER, 0);
     lv_label_set_text(ans_footer_label_, "再说“你好大脚怪”或轻点屏幕继续提问");
@@ -639,7 +642,7 @@ bool SasquatchApp::resume(void)
     return true;
 }
 
-ESP_UTILS_REGISTER_PLUGIN_WITH_CONSTRUCTOR(systems::base::App, SasquatchApp, "大脚怪助手", []() {
+ESP_UTILS_REGISTER_PLUGIN_WITH_CONSTRUCTOR(systems::base::App, SasquatchApp, "Sasquatch", []() {
     return std::shared_ptr<SasquatchApp>(SasquatchApp::requestInstance(), [](SasquatchApp *p) {});
 })
 

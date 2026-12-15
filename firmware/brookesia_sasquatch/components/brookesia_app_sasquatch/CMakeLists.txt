@@ -6,7 +6,7 @@ file(GLOB_RECURSE PROJ_SRCS_CPP ${PROJ_SRC}/*.cpp)
 idf_component_register(
     SRCS ${PROJ_SRCS_C} ${PROJ_SRCS_CPP}
     INCLUDE_DIRS ${PROJ_SRC}
-    REQUIRES esp_websocket_client json esp-sr xiaozhi-fonts waveshare__esp32_s3_touch_amoled_2_16 brookesia_core
+    REQUIRES esp_websocket_client json esp-sr xiaozhi-fonts esp-wifi-connect waveshare__esp32_s3_touch_amoled_2_16 brookesia_core
     WHOLE_ARCHIVE
 )
 
