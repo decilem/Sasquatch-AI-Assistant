@@ -1,0 +1,15 @@
+services:
+  voice-hub:
+    build: .
+    image: homelab-voice-hub:1.0.0
+    user: "1001:1001"
+    ports:
+      - "10.0.0.201:8790:8790"
+    volumes:
+      - ./src:/app:ro
+      - ./secrets:/keys:ro
+    environment:
+      - DEEPSEEK_KEY_FILE=/keys/deepseek
+      - DEEPSEEK_MODEL=deepseek-chat
+      - ASR_THREADS=4
+    restart: unless-stopped
